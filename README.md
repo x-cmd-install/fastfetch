@@ -32,27 +32,27 @@ Total: **139,366** lines of code across **925** files in the top 5 languages.
 ## Release
 
 - **Latest**: `2.72.0` (2026-11-28)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-11-30
 - **Assets in release**: 65
 
 ## Popularity
 
-- **Stars**: 25,492 · **Forks**: 961 · **Open issues**: 1,431 · **Contributors**: 263
+- **Stars**: 25,508 · **Forks**: 965 · **Open issues**: 1,432 · **Contributors**: 264
 
 ## Totals (cumulative)
 
-- **Releases**: 189 · **Merged PRs**: 726 · **Open PRs**: 57 · **Closed issues**: 1345 · **Open issues**: 86 · **Commits**: 8087
+- **Releases**: 189 · **Merged PRs**: 728 · **Open PRs**: 57 · **Closed issues**: 1345 · **Open issues**: 87 · **Commits**: 8090
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 2 | 22 | 18 | 9 | 16 | 0 |
-| last60d | 2026-09-30 | 3 | 36 | 29 | 26 | 30 | 0 |
-| 90d | 2026-08-31 | 7 | 58 | 41 | 47 | 36 | 0 |
-| last180d | 2026-06-02 | 15 | 100 | 50 | 116 | 54 | 0 |
-| 360d | 2025-12-04 | 27 | 160 | 55 | 242 | 67 | 0 |
-| last720d | 2024-12-09 | 63 | 288 | 56 | 596 | 82 | 2782 |
+| 30d | 2026-10-31 | 2 | 21 | 18 | 9 | 16 | 43 |
+| last60d | 2026-10-01 | 3 | 38 | 29 | 26 | 31 | 118 |
+| 90d | 2026-09-01 | 7 | 58 | 41 | 43 | 37 | 293 |
+| last180d | 2026-06-03 | 15 | 101 | 50 | 115 | 55 | 671 |
+| 360d | 2025-12-05 | 27 | 161 | 55 | 241 | 68 | 1424 |
+| last720d | 2024-12-10 | 63 | 290 | 56 | 595 | 83 | 2783 |
 
 ## Release assets
 
@@ -133,4 +133,4 @@ Install metadata for fastfetch lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:12:56Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:18:59Z._
