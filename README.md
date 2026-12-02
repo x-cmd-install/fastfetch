@@ -14,12 +14,12 @@ x install fastfetch
 
 ## Code insight
 
-Total: **139,385** lines of code across **925** files in the top 5 languages.
+Total: **139,436** lines of code across **925** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 98,350 | 7,542 | 14,640 | 535 |
-| CHeader | 20,799 | 12,316 | 4,135 | 332 |
+| C | 98,400 | 7,546 | 14,644 | 535 |
+| CHeader | 20,800 | 12,316 | 4,135 | 332 |
 | Json | 6,128 | 0 | 2 | 6 |
 | Bitbake | 5,929 | 1,166 | 26 | 26 |
 | Cpp | 2,766 | 205 | 546 | 26 |
@@ -32,27 +32,27 @@ Total: **139,385** lines of code across **925** files in the top 5 languages.
 ## Release
 
 - **Latest**: `2.72.0` (2026-11-28)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 - **Assets in release**: 65
 
 ## Popularity
 
-- **Stars**: 25,517 · **Forks**: 966 · **Open issues**: 1,433 · **Contributors**: 265
+- **Stars**: 25,532 · **Forks**: 965 · **Open issues**: 1,435 · **Contributors**: 269
 
 ## Totals (cumulative)
 
-- **Releases**: 189 · **Merged PRs**: 731 · **Open PRs**: 59 · **Closed issues**: 1347 · **Open issues**: 86 · **Commits**: 8094
+- **Releases**: 189 · **Merged PRs**: 734 · **Open PRs**: 56 · **Closed issues**: 1348 · **Open issues**: 87 · **Commits**: 8099
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 22 | 20 | 11 | 14 | 47 |
-| last60d | 2026-10-02 | 3 | 40 | 31 | 27 | 30 | 122 |
-| 90d | 2026-09-02 | 4 | 60 | 43 | 45 | 36 | 297 |
-| last180d | 2026-06-04 | 14 | 103 | 52 | 117 | 52 | 675 |
-| 360d | 2025-12-06 | 26 | 164 | 57 | 243 | 66 | 1428 |
-| last720d | 2024-12-11 | 63 | 293 | 58 | 597 | 82 | 2786 |
+| 30d | 2026-11-02 | 2 | 25 | 17 | 12 | 15 | 52 |
+| last60d | 2026-10-03 | 3 | 42 | 26 | 28 | 31 | 127 |
+| 90d | 2026-09-03 | 4 | 62 | 40 | 46 | 37 | 302 |
+| last180d | 2026-06-05 | 13 | 104 | 49 | 115 | 53 | 680 |
+| 360d | 2025-12-07 | 26 | 167 | 54 | 243 | 67 | 1433 |
+| last720d | 2024-12-12 | 63 | 296 | 55 | 597 | 83 | 2786 |
 
 ## Release assets
 
@@ -133,4 +133,4 @@ Install metadata for fastfetch lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:48:19Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:16:43Z._
