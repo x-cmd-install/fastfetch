@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1167523,
       "digest": "sha256:0706eb7ea93a816f54faf8063e594a22651341db8c9097be48c0f8e537ce4ceb",
-      "download_count": 43,
+      "download_count": 49,
       "created_at": "2026-11-28T05:58:35Z",
       "updated_at": "2026-11-28T05:58:35Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-android-aarch64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1194112,
       "digest": "sha256:47eeba853f71d2990ae1bc259c4fa567722ec3f0e26f57149671669dda1207f4",
-      "download_count": 43,
+      "download_count": 51,
       "created_at": "2026-11-28T05:58:34Z",
       "updated_at": "2026-11-28T05:58:35Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-android-aarch64.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1259669,
       "digest": "sha256:ee67e4a4a6d438ddef0b6c85c95a5c749be1be1a86a2ef800d0c5e7870ca5d29",
-      "download_count": 37,
+      "download_count": 41,
       "created_at": "2026-11-28T05:58:33Z",
       "updated_at": "2026-11-28T05:58:33Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-android-amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1285584,
       "digest": "sha256:f1265727a60601a8f2ae9511473b6dba60958ef7b19f90678470b98fd4f7ac3b",
-      "download_count": 44,
+      "download_count": 50,
       "created_at": "2026-11-28T05:58:32Z",
       "updated_at": "2026-11-28T05:58:32Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-android-amd64.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1146771,
       "digest": "sha256:da8d78649d18d1b862e16a8c7e72c34af8aa04771d8b88b51073c589cdbf7d64",
-      "download_count": 22,
+      "download_count": 26,
       "created_at": "2026-11-28T05:58:34Z",
       "updated_at": "2026-11-28T05:58:34Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-android-armv7-a.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1173393,
       "digest": "sha256:dbc285332a7fba6d9bcc0209390d29c9aa73f1fe9c0c404ea62f627e2e722745",
-      "download_count": 27,
+      "download_count": 30,
       "created_at": "2026-11-28T05:58:33Z",
       "updated_at": "2026-11-28T05:58:33Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-android-armv7-a.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 802572,
       "digest": "sha256:f31bcc9aa7fe97225aa1acfcddfb5dfac280777ddaacea7eccf8d55505952dec",
-      "download_count": 45,
+      "download_count": 50,
       "created_at": "2026-11-28T05:58:31Z",
       "updated_at": "2026-11-28T05:58:32Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-freebsd-amd64.pkg"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1452258,
       "digest": "sha256:3f86b9fce2762e358de98f97301dec90ab8eb6e973d7e0d34e1240dafecaaa86",
-      "download_count": 22,
+      "download_count": 24,
       "created_at": "2026-11-28T05:58:31Z",
       "updated_at": "2026-11-28T05:58:31Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-freebsd-amd64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1476336,
       "digest": "sha256:3d1e5648d379058b300dacc5350cb7b66ea9c143c4343295dc6238174d5c99a1",
-      "download_count": 33,
+      "download_count": 39,
       "created_at": "2026-11-28T05:58:30Z",
       "updated_at": "2026-11-28T05:58:30Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-freebsd-amd64.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 1815032,
       "digest": "sha256:9ea86d4b6ffb90305e827731c4b3e8d01ca2d46d584fa9079bc62c26c2afcbf4",
-      "download_count": 28,
+      "download_count": 32,
       "created_at": "2026-11-28T05:58:29Z",
       "updated_at": "2026-11-28T05:58:30Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-haiku-amd64.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 1556270,
       "digest": "sha256:8bb56fd544d48a78c526d5ad131db16476bebb05be2e353fc3674178cf46c1a1",
-      "download_count": 52,
+      "download_count": 61,
       "created_at": "2026-11-28T05:58:28Z",
       "updated_at": "2026-11-28T05:58:28Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-aarch64-polyfilled.deb"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 1562818,
       "digest": "sha256:4dc094e5a890cb45d31db59f72a9d1a68c45fc4283ec7e840c71489a722b04b3",
-      "download_count": 20,
+      "download_count": 21,
       "created_at": "2026-11-28T05:58:27Z",
       "updated_at": "2026-11-28T05:58:28Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-aarch64-polyfilled.rpm"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 1552770,
       "digest": "sha256:9123cb79981745b6c1a9b8e4e449bdc62c74124bc77b9f9ceef94aee7fe846c3",
-      "download_count": 38,
+      "download_count": 41,
       "created_at": "2026-11-28T05:58:27Z",
       "updated_at": "2026-11-28T05:58:27Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-aarch64-polyfilled.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 1546532,
       "digest": "sha256:b47def2577558128e13a0d3c9785d398fa40aca6939f054c8c95aa8d4f4e589d",
-      "download_count": 1060,
+      "download_count": 1224,
       "created_at": "2026-11-28T05:58:25Z",
       "updated_at": "2026-11-28T05:58:26Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-aarch64.deb"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 1557322,
       "digest": "sha256:6f3047ceb42d25ce537ce637bdde909d59cbb8dbc5b2cf0bcc9922af4517c7af",
-      "download_count": 34,
+      "download_count": 41,
       "created_at": "2026-11-28T05:58:25Z",
       "updated_at": "2026-11-28T05:58:25Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-aarch64.rpm"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 1544884,
       "digest": "sha256:18302635aea6e4cd91a6d82cda4da8f740c54daea37699a275dce5ccff952dd4",
-      "download_count": 259,
+      "download_count": 322,
       "created_at": "2026-11-28T05:58:24Z",
       "updated_at": "2026-11-28T05:58:25Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-aarch64.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 1568585,
       "digest": "sha256:2c97f7e0b7ff71a4e8bf3329ab541011f029038369339bd02ccd50744b2a4808",
-      "download_count": 27,
+      "download_count": 33,
       "created_at": "2026-11-28T05:58:23Z",
       "updated_at": "2026-11-28T05:58:24Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-aarch64.zip"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 1525726,
       "digest": "sha256:197a1731d50ebdc63dcecb429a2349a44f67fec183f653b30335ada5ec78907c",
-      "download_count": 114,
+      "download_count": 127,
       "created_at": "2026-11-28T05:58:23Z",
       "updated_at": "2026-11-28T05:58:23Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64-polyfilled.deb"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 1532523,
       "digest": "sha256:a14b72330a248622197aa789d469365d45b85b6ec58706a53a4a1856180b33da",
-      "download_count": 26,
+      "download_count": 28,
       "created_at": "2026-11-28T05:58:22Z",
       "updated_at": "2026-11-28T05:58:23Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64-polyfilled.rpm"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 1522568,
       "digest": "sha256:44bb19f0db710b85bfc321e901e650e1af90d2a40615fc593bda5b7bbcfceae5",
-      "download_count": 104,
+      "download_count": 133,
       "created_at": "2026-11-28T05:58:22Z",
       "updated_at": "2026-11-28T05:58:22Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64-polyfilled.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 1549752,
       "digest": "sha256:4b46afcdc32533b49a87c0a29e637462c3b91681329e630eb820ddec4b90b09c",
-      "download_count": 30,
+      "download_count": 32,
       "created_at": "2026-11-28T05:58:21Z",
       "updated_at": "2026-11-28T05:58:22Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64-polyfilled.zip"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 1518822,
       "digest": "sha256:ed2680d98c2cf32e4f923c957ae5f825077b6e92f45c124d3447d4173086b6ce",
-      "download_count": 2295,
+      "download_count": 2742,
       "created_at": "2026-11-28T05:58:20Z",
       "updated_at": "2026-11-28T05:58:21Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64.deb"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 1527021,
       "digest": "sha256:a54cd87e25aa8bd67bb128a6eb9d9bd28387442d0cb46e295635789b38ae23b1",
-      "download_count": 127,
+      "download_count": 143,
       "created_at": "2026-11-28T05:58:20Z",
       "updated_at": "2026-11-28T05:58:20Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64.rpm"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 1517100,
       "digest": "sha256:bb18afe171c65e12fed88ee0f5e5b26031412d6b9c21d6d65d6ebee15ef8e083",
-      "download_count": 2135,
+      "download_count": 2764,
       "created_at": "2026-11-28T05:58:19Z",
       "updated_at": "2026-11-28T05:58:20Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64.tar.gz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 1540437,
       "digest": "sha256:c9fed59d16b37c2c6d7d3c38edef64e3568bd740893e8a368030be9b79457e44",
-      "download_count": 103,
+      "download_count": 118,
       "created_at": "2026-11-28T05:58:19Z",
       "updated_at": "2026-11-28T05:58:19Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64.zip"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 6719790,
       "digest": "sha256:9fb4f53b1081a5a661387719967b7232d5fa65e70f48fcd9e21ede9007270036",
-      "download_count": 79,
+      "download_count": 95,
       "created_at": "2026-11-28T05:58:18Z",
       "updated_at": "2026-11-28T05:58:18Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-armv7l.deb"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 1160089,
       "digest": "sha256:cdfee27fde29da045debef6823f889246c6f395ff6ea624ebf846baf7cef71d2",
-      "download_count": 20,
+      "download_count": 22,
       "created_at": "2026-11-28T05:58:17Z",
       "updated_at": "2026-11-28T05:58:18Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-armv7l.rpm"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 6718001,
       "digest": "sha256:34cf8ee79c1293a10b336aafe2659e32fbe2e4598d46cfa2029777446804b618",
-      "download_count": 53,
+      "download_count": 59,
       "created_at": "2026-11-28T05:58:16Z",
       "updated_at": "2026-11-28T05:58:17Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-armv7l.tar.gz"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 1615052,
       "digest": "sha256:886b1ef30b4d807b45020590a24fcd09f7172ef8fd4365a3fd66d3b0efe293ba",
-      "download_count": 43,
+      "download_count": 51,
       "created_at": "2026-11-28T05:58:15Z",
       "updated_at": "2026-11-28T05:58:15Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-i686.deb"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 1624474,
       "digest": "sha256:074a0edde86279b584f774684d6a62bd0db2591dfca2819363b9a9f47cebed7c",
-      "download_count": 22,
+      "download_count": 25,
       "created_at": "2026-11-28T05:58:14Z",
       "updated_at": "2026-11-28T05:58:15Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-i686.rpm"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 1615690,
       "digest": "sha256:a48760ac37bdeaf16c252124306976d0a3d4fa5f8ec8a0b49bf857ea632ece25",
-      "download_count": 30,
+      "download_count": 33,
       "created_at": "2026-11-28T05:58:14Z",
       "updated_at": "2026-11-28T05:58:14Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-i686.tar.gz"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 1637522,
       "digest": "sha256:4c4d330b2cbe53ed20757fd2bcb389a4806735eaf73c29f0c3faff245b9f8cfa",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-11-28T05:58:13Z",
       "updated_at": "2026-11-28T05:58:13Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-i686.zip"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 7048658,
       "digest": "sha256:71d6123b449756ed79b659e23002ab9a48a0ea29bb5f71369c38a77e5920bb2f",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-11-28T05:58:12Z",
       "updated_at": "2026-11-28T05:58:13Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-ppc64le.deb"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 7047127,
       "digest": "sha256:39b7fab8d9e9102a9b1b399d7fd84b87db227d4e0cff6446c3c57aa2623a0c61",
-      "download_count": 22,
+      "download_count": 24,
       "created_at": "2026-11-28T05:58:11Z",
       "updated_at": "2026-11-28T05:58:11Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-ppc64le.tar.gz"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 6453678,
       "digest": "sha256:cbae0a2fe28713826148b62eb0678b0acb6cccae3e471d07cd5991001fd6a0fc",
-      "download_count": 17,
+      "download_count": 19,
       "created_at": "2026-11-28T05:58:09Z",
       "updated_at": "2026-11-28T05:58:09Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-riscv64.deb"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 1294124,
       "digest": "sha256:06234e0d5753d38bedd1b8c222f27e45753f380f63027e45a7b80d9fd3856334",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-11-28T05:58:08Z",
       "updated_at": "2026-11-28T05:58:09Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-riscv64.rpm"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 6452712,
       "digest": "sha256:5075d7338bf079fe9b21a843020e5abfae9087b453b34370a4db3b792099c93b",
-      "download_count": 28,
+      "download_count": 30,
       "created_at": "2026-11-28T05:58:07Z",
       "updated_at": "2026-11-28T05:58:08Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-riscv64.tar.gz"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 7087118,
       "digest": "sha256:9e4f1e1880c414ea42288527eaf6caeef4f4d007d9e262bb99bfb9e8b35fc6ca",
-      "download_count": 17,
+      "download_count": 19,
       "created_at": "2026-11-28T05:58:06Z",
       "updated_at": "2026-11-28T05:58:06Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-s390x.deb"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 1378526,
       "digest": "sha256:3f358a808b7d62060770bdaffc700c8caf95b26e403f2e28f85c61aeb2c944ec",
-      "download_count": 17,
+      "download_count": 21,
       "created_at": "2026-11-28T05:58:05Z",
       "updated_at": "2026-11-28T05:58:06Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-s390x.rpm"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 7085850,
       "digest": "sha256:c096121feb3af077b0f6604d0340f638ee426bda4699bc4b0a2cec0cd6ab97e8",
-      "download_count": 17,
+      "download_count": 20,
       "created_at": "2026-11-28T05:58:04Z",
       "updated_at": "2026-11-28T05:58:05Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-s390x.tar.gz"
@@ -1759,7 +1759,7 @@
       "state": "uploaded",
       "size": 2096852,
       "digest": "sha256:6da1b4fc3bc6276f962cd2d10ff237e1ddc2d356a5da8908db8208e330faa415",
-      "download_count": 477,
+      "download_count": 571,
       "created_at": "2026-11-28T05:58:03Z",
       "updated_at": "2026-11-28T05:58:03Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-macos-universal.tar.gz"
@@ -1795,7 +1795,7 @@
       "state": "uploaded",
       "size": 2120897,
       "digest": "sha256:275723951b5ab6127991e98a7270864a0e513367409b78fc7dba3a3aa78f5955",
-      "download_count": 163,
+      "download_count": 195,
       "created_at": "2026-11-28T05:58:02Z",
       "updated_at": "2026-11-28T05:58:02Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-macos-universal.zip"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 1588029,
       "digest": "sha256:860acb85093577c3b159fe1c4e7911593b9c5b60e324613d14bf5c8b5537a4c2",
-      "download_count": 59,
+      "download_count": 69,
       "created_at": "2026-11-28T05:58:02Z",
       "updated_at": "2026-11-28T05:58:02Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-musl-amd64.tar.gz"
@@ -2191,7 +2191,7 @@
       "state": "uploaded",
       "size": 747939,
       "digest": "sha256:13c75d128e72339418bc3a8bbb3e9a6dbf4e15ce0e0c430d64b9dab88836a9e1",
-      "download_count": 59,
+      "download_count": 70,
       "created_at": "2026-11-28T05:57:55Z",
       "updated_at": "2026-11-28T05:57:56Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-windows-aarch64.7z"
@@ -2227,7 +2227,7 @@
       "state": "uploaded",
       "size": 1420886,
       "digest": "sha256:0ea242ab86978c0a8faab0e836160f86c1dee95eecd62596a374aae797815e1d",
-      "download_count": 268,
+      "download_count": 323,
       "created_at": "2026-11-28T05:57:55Z",
       "updated_at": "2026-11-28T05:57:55Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-windows-aarch64.zip"
@@ -2263,7 +2263,7 @@
       "state": "uploaded",
       "size": 817722,
       "digest": "sha256:7ab04652de7b5298b295593382b0c7f24c17303623420fe299337ee99cac7b75",
-      "download_count": 2479,
+      "download_count": 2737,
       "created_at": "2026-11-28T05:57:54Z",
       "updated_at": "2026-11-28T05:57:55Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-windows-amd64.7z"
@@ -2299,7 +2299,7 @@
       "state": "uploaded",
       "size": 1515589,
       "digest": "sha256:97f71d460f514acb8405aa861e7a957b8378d79f91ce17adfb1193e32a6b4038",
-      "download_count": 10639,
+      "download_count": 12257,
       "created_at": "2026-11-28T05:57:54Z",
       "updated_at": "2026-11-28T05:57:54Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-windows-amd64.zip"
@@ -2335,7 +2335,7 @@
       "state": "uploaded",
       "size": 6030,
       "digest": "sha256:93c9a866598a7d0b8d31b0bea4a1b22373456e69c2c2ca9e5234e4f0fe22cb93",
-      "download_count": 126,
+      "download_count": 138,
       "created_at": "2026-11-28T05:58:36Z",
       "updated_at": "2026-11-28T05:58:36Z",
       "browser_download_url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/SHA256SUMS.txt"
