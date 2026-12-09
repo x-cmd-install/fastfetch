@@ -14,11 +14,11 @@ x install fastfetch
 
 ## Code insight
 
-Total: **139,507** lines of code across **925** files in the top 5 languages.
+Total: **139,517** lines of code across **925** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 98,469 | 7,550 | 14,647 | 535 |
+| C | 98,470 | 7,550 | 14,647 | 535 |
 | CHeader | 20,802 | 12,316 | 4,135 | 332 |
 | Json | 6,128 | 0 | 2 | 6 |
 | Bitbake | 5,929 | 1,166 | 26 | 26 |
@@ -37,22 +37,22 @@ Total: **139,507** lines of code across **925** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 25,585 · **Forks**: 973 · **Open issues**: 1,439 · **Contributors**: 271
+- **Stars**: 25,596 · **Forks**: 971 · **Open issues**: 1,439 · **Contributors**: 272
 
 ## Totals (cumulative)
 
-- **Releases**: 189 · **Merged PRs**: 737 · **Open PRs**: 59 · **Closed issues**: 1353 · **Open issues**: 86 · **Commits**: 8107
+- **Releases**: 189 · **Merged PRs**: 738 · **Open PRs**: 58 · **Closed issues**: 1353 · **Open issues**: 86 · **Commits**: 8108
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 25 | 17 | 13 | 14 | 52 |
-| last60d | 2026-10-09 | 3 | 42 | 28 | 27 | 29 | 94 |
-| 90d | 2026-09-09 | 4 | 62 | 41 | 45 | 37 | 293 |
-| last180d | 2026-06-11 | 12 | 107 | 51 | 110 | 52 | 660 |
-| 360d | 2025-12-13 | 26 | 169 | 57 | 247 | 65 | 1424 |
-| last720d | 2024-12-18 | 63 | 293 | 58 | 597 | 82 | 2774 |
+| 30d | 2026-11-09 | 1 | 26 | 16 | 13 | 14 | 53 |
+| last60d | 2026-10-10 | 3 | 42 | 27 | 27 | 29 | 95 |
+| 90d | 2026-09-10 | 4 | 63 | 39 | 44 | 37 | 294 |
+| last180d | 2026-06-12 | 12 | 108 | 50 | 109 | 52 | 661 |
+| 360d | 2025-12-14 | 26 | 169 | 56 | 246 | 65 | 1425 |
+| last720d | 2024-12-19 | 61 | 294 | 57 | 595 | 82 | 2768 |
 
 ## Release assets
 
@@ -133,4 +133,4 @@ Install metadata for fastfetch lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:07:37Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:48:02Z._
