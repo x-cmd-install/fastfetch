@@ -37,22 +37,22 @@ Total: **139,517** lines of code across **925** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 25,612 · **Forks**: 973 · **Open issues**: 1,442 · **Contributors**: 272
+- **Stars**: 25,619 · **Forks**: 974 · **Open issues**: 1,443 · **Contributors**: 272
 
 ## Totals (cumulative)
 
-- **Releases**: 189 · **Merged PRs**: 738 · **Open PRs**: 61 · **Closed issues**: 1353 · **Open issues**: 89 · **Commits**: 8108
+- **Releases**: 189 · **Merged PRs**: 738 · **Open PRs**: 61 · **Closed issues**: 1353 · **Open issues**: 90 · **Commits**: 8108
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 26 | 19 | 13 | 17 | 53 |
-| last60d | 2026-10-11 | 3 | 41 | 30 | 27 | 32 | 95 |
-| 90d | 2026-09-11 | 4 | 63 | 42 | 44 | 40 | 294 |
-| last180d | 2026-06-13 | 12 | 108 | 53 | 109 | 54 | 661 |
-| 360d | 2025-12-15 | 26 | 169 | 59 | 246 | 68 | 1425 |
-| last720d | 2024-12-20 | 61 | 294 | 60 | 592 | 85 | 2766 |
+| 30d | 2026-11-11 | 1 | 26 | 19 | 13 | 18 | 53 |
+| last60d | 2026-10-12 | 3 | 41 | 30 | 26 | 32 | 95 |
+| 90d | 2026-09-12 | 4 | 63 | 42 | 43 | 40 | 294 |
+| last180d | 2026-06-14 | 12 | 108 | 53 | 108 | 55 | 661 |
+| 360d | 2025-12-16 | 26 | 168 | 59 | 246 | 69 | 1425 |
+| last720d | 2024-12-21 | 61 | 293 | 60 | 590 | 86 | 2758 |
 
 ## Release assets
 
@@ -133,4 +133,4 @@ Install metadata for fastfetch lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:56:31Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:19:38Z._
