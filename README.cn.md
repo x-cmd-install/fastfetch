@@ -14,12 +14,12 @@ x install fastfetch
 
 ## 代码洞察
 
-合计: **141,727** 行代码（覆盖前 5 种语言、共 **959** 个文件）。
+合计: **142,570** 行代码（覆盖前 5 种语言、共 **964** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| C | 100,230 | 7,758 | 14,893 | 562 |
-| CHeader | 20,880 | 12,324 | 4,158 | 339 |
+| C | 100,509 | 7,773 | 14,936 | 565 |
+| CHeader | 20,963 | 12,332 | 4,172 | 341 |
 | Json | 6,202 | 0 | 2 | 6 |
 | Bitbake | 5,929 | 1,166 | 26 | 26 |
 | Cpp | 2,766 | 205 | 546 | 26 |
@@ -31,98 +31,103 @@ x install fastfetch
 
 ## 发布
 
-- **最新版本**: `2.72.0` (2026-11-28)
-- **最近提交**: 2026-12-17
-- **Release 含资产**: 65 个
+- **最新版本**: `2.73.0` (2026-12-18)
+- **最近提交**: 2026-12-18
+- **Release 含资产**: 70 个
 
 ## 流行度
 
-- **Star**: 25,663 · **Fork**: 984 · **开放 issue**: 1,451 · **贡献者**: 281
+- **Star**: 25,675 · **Fork**: 986 · **开放 issue**: 1,451 · **贡献者**: 281
 
 ## 累计统计
 
-- **发布数**: 189 · **已合并 PR**: 751 · **开放 PR**: 60 · **已关闭 issue**: 1372 · **开放 issue**: 79 · **提交数**: 8166
+- **发布数**: 190 · **已合并 PR**: 752 · **开放 PR**: 59 · **已关闭 issue**: 1372 · **开放 issue**: 79 · **提交数**: 8180
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 30 | 15 | 21 | 10 | 94 |
-| last60d | 2026-10-19 | 2 | 51 | 30 | 40 | 23 | 147 |
-| 90d | 2026-09-19 | 4 | 73 | 41 | 54 | 31 | 298 |
-| last180d | 2026-06-21 | 12 | 118 | 52 | 123 | 46 | 685 |
-| 360d | 2025-12-23 | 25 | 180 | 58 | 255 | 58 | 1472 |
-| last720d | 2024-12-28 | 60 | 304 | 59 | 602 | 75 | 2783 |
+| 30d | 2026-11-19 | 2 | 30 | 14 | 21 | 10 | 108 |
+| last60d | 2026-10-20 | 3 | 52 | 29 | 40 | 21 | 161 |
+| 90d | 2026-09-20 | 5 | 72 | 40 | 54 | 31 | 312 |
+| last180d | 2026-06-22 | 13 | 119 | 51 | 122 | 46 | 699 |
+| 360d | 2025-12-24 | 26 | 181 | 56 | 255 | 58 | 1486 |
+| last720d | 2024-12-29 | 61 | 305 | 58 | 602 | 75 | 2792 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [fastfetch-android-aarch64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-android-aarch64.tar.gz) | 1.1 MiB | `native/linux/arm64` |
-| [fastfetch-android-aarch64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-android-aarch64.zip) | 1.1 MiB | `other` |
-| [fastfetch-android-amd64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-android-amd64.tar.gz) | 1.2 MiB | `native/linux/x64` |
-| [fastfetch-android-amd64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-android-amd64.zip) | 1.2 MiB | `other` |
-| [fastfetch-android-armv7-a.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-android-armv7-a.tar.gz) | 1.1 MiB | `native/linux/arm` |
-| [fastfetch-android-armv7-a.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-android-armv7-a.zip) | 1.1 MiB | `other` |
-| [fastfetch-freebsd-amd64.pkg](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-freebsd-amd64.pkg) | 783.8 KiB | `other` |
-| [fastfetch-freebsd-amd64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-freebsd-amd64.tar.gz) | 1.4 MiB | `native/linux/x64` |
-| [fastfetch-freebsd-amd64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-freebsd-amd64.zip) | 1.4 MiB | `other` |
-| [fastfetch-haiku-amd64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-haiku-amd64.tar.gz) | 1.7 MiB | `native/linux/x64` |
-| [fastfetch-haiku-amd64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-haiku-amd64.zip) | 1.8 MiB | `other` |
-| [fastfetch-linux-aarch64-polyfilled.deb](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-aarch64-polyfilled.deb) | 1.5 MiB | `native/linux/arm64` |
-| [fastfetch-linux-aarch64-polyfilled.rpm](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-aarch64-polyfilled.rpm) | 1.5 MiB | `native/linux/arm64` |
-| [fastfetch-linux-aarch64-polyfilled.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-aarch64-polyfilled.tar.gz) | 1.5 MiB | `native/linux/arm64` |
-| [fastfetch-linux-aarch64-polyfilled.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-aarch64-polyfilled.zip) | 1.5 MiB | `native/linux/arm64` |
-| [fastfetch-linux-aarch64.deb](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-aarch64.deb) | 1.5 MiB | `native/linux/arm64` |
-| [fastfetch-linux-aarch64.rpm](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-aarch64.rpm) | 1.5 MiB | `native/linux/arm64` |
-| [fastfetch-linux-aarch64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-aarch64.tar.gz) | 1.5 MiB | `native/linux/arm64` |
-| [fastfetch-linux-aarch64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-aarch64.zip) | 1.5 MiB | `native/linux/arm64` |
-| [fastfetch-linux-amd64-polyfilled.deb](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64-polyfilled.deb) | 1.5 MiB | `native/linux/x64` |
-| [fastfetch-linux-amd64-polyfilled.rpm](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64-polyfilled.rpm) | 1.5 MiB | `native/linux/x64` |
-| [fastfetch-linux-amd64-polyfilled.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64-polyfilled.tar.gz) | 1.5 MiB | `native/linux/x64` |
-| [fastfetch-linux-amd64-polyfilled.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64-polyfilled.zip) | 1.5 MiB | `native/linux/x64` |
-| [fastfetch-linux-amd64.deb](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64.deb) | 1.4 MiB | `native/linux/x64` |
-| [fastfetch-linux-amd64.rpm](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64.rpm) | 1.5 MiB | `native/linux/x64` |
-| [fastfetch-linux-amd64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64.tar.gz) | 1.4 MiB | `native/linux/x64` |
-| [fastfetch-linux-amd64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64.zip) | 1.5 MiB | `native/linux/x64` |
-| [fastfetch-linux-armv7l.deb](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-armv7l.deb) | 6.4 MiB | `native/linux/arm` |
-| [fastfetch-linux-armv7l.rpm](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-armv7l.rpm) | 1.1 MiB | `native/linux/arm` |
-| [fastfetch-linux-armv7l.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-armv7l.tar.gz) | 6.4 MiB | `native/linux/arm` |
-| [fastfetch-linux-armv7l.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-armv7l.zip) | 6.4 MiB | `native/linux/arm` |
-| [fastfetch-linux-i686.deb](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-i686.deb) | 1.5 MiB | `native/linux/x86` |
-| [fastfetch-linux-i686.rpm](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-i686.rpm) | 1.5 MiB | `native/linux/x86` |
-| [fastfetch-linux-i686.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-i686.tar.gz) | 1.5 MiB | `native/linux/x86` |
-| [fastfetch-linux-i686.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-i686.zip) | 1.6 MiB | `native/linux/x86` |
-| [fastfetch-linux-ppc64le.deb](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-ppc64le.deb) | 6.7 MiB | `other` |
-| [fastfetch-linux-ppc64le.rpm](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-ppc64le.rpm) | 1.3 MiB | `other` |
-| [fastfetch-linux-ppc64le.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-ppc64le.tar.gz) | 6.7 MiB | `native/unknown` |
-| [fastfetch-linux-ppc64le.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-ppc64le.zip) | 6.7 MiB | `other` |
-| [fastfetch-linux-riscv64.deb](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-riscv64.deb) | 6.2 MiB | `native/linux/riscv64` |
-| [fastfetch-linux-riscv64.rpm](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-riscv64.rpm) | 1.2 MiB | `native/linux/riscv64` |
-| [fastfetch-linux-riscv64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-riscv64.tar.gz) | 6.2 MiB | `native/linux/riscv64` |
-| [fastfetch-linux-riscv64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-riscv64.zip) | 6.2 MiB | `native/linux/riscv64` |
-| [fastfetch-linux-s390x.deb](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-s390x.deb) | 6.8 MiB | `other` |
-| [fastfetch-linux-s390x.rpm](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-s390x.rpm) | 1.3 MiB | `other` |
-| [fastfetch-linux-s390x.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-s390x.tar.gz) | 6.8 MiB | `native/unknown` |
-| [fastfetch-linux-s390x.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-s390x.zip) | 6.8 MiB | `other` |
-| [fastfetch-macos-universal.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-macos-universal.tar.gz) | 2.0 MiB | `native/darwin/x64` |
-| [fastfetch-macos-universal.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-macos-universal.zip) | 2.0 MiB | `native/darwin/x64` |
-| [fastfetch-musl-amd64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-musl-amd64.tar.gz) | 1.5 MiB | `native/linux/x64/musl` |
-| [fastfetch-musl-amd64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-musl-amd64.zip) | 1.5 MiB | `other` |
-| [fastfetch-netbsd-amd64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-netbsd-amd64.tar.gz) | 1.4 MiB | `native/linux/x64` |
-| [fastfetch-netbsd-amd64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-netbsd-amd64.zip) | 1.5 MiB | `other` |
-| [fastfetch-omnios-amd64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-omnios-amd64.tar.gz) | 1.7 MiB | `native/linux/x64` |
-| [fastfetch-omnios-amd64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-omnios-amd64.zip) | 1.7 MiB | `other` |
-| [fastfetch-openbsd-amd64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-openbsd-amd64.tar.gz) | 1.4 MiB | `native/linux/x64` |
-| [fastfetch-openbsd-amd64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-openbsd-amd64.zip) | 1.4 MiB | `other` |
-| [fastfetch-solaris-amd64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-solaris-amd64.tar.gz) | 1.5 MiB | `native/linux/x64` |
-| [fastfetch-solaris-amd64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-solaris-amd64.zip) | 1.5 MiB | `other` |
-| [fastfetch-windows-aarch64.7z](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-windows-aarch64.7z) | 730.4 KiB | `native/win/arm64` |
-| [fastfetch-windows-aarch64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-windows-aarch64.zip) | 1.4 MiB | `native/win/arm64` |
-| [fastfetch-windows-amd64.7z](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-windows-amd64.7z) | 798.6 KiB | `native/win/x64` |
-| [fastfetch-windows-amd64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-windows-amd64.zip) | 1.4 MiB | `native/win/x64` |
-| [SHA256SUMS.txt](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/SHA256SUMS.txt) | 5.9 KiB | `other` |
-| [SHA512SUMS.txt](https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/SHA512SUMS.txt) | 9.8 KiB | `other` |
+| [fastfetch-android-aarch64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-android-aarch64.tar.gz) | 1.1 MiB | `native/linux/arm64` |
+| [fastfetch-android-aarch64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-android-aarch64.zip) | 1.1 MiB | `other` |
+| [fastfetch-android-amd64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-android-amd64.tar.gz) | 1.2 MiB | `native/linux/x64` |
+| [fastfetch-android-amd64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-android-amd64.zip) | 1.2 MiB | `other` |
+| [fastfetch-android-armv7-a.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-android-armv7-a.tar.gz) | 1.1 MiB | `native/linux/arm` |
+| [fastfetch-android-armv7-a.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-android-armv7-a.zip) | 1.1 MiB | `other` |
+| [fastfetch-freebsd-amd64.pkg](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-freebsd-amd64.pkg) | 787.8 KiB | `other` |
+| [fastfetch-freebsd-amd64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-freebsd-amd64.tar.gz) | 1.4 MiB | `native/linux/x64` |
+| [fastfetch-freebsd-amd64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-freebsd-amd64.zip) | 1.4 MiB | `other` |
+| [fastfetch-haiku-amd64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-haiku-amd64.tar.gz) | 1.7 MiB | `native/linux/x64` |
+| [fastfetch-haiku-amd64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-haiku-amd64.zip) | 1.8 MiB | `other` |
+| [fastfetch-ios-aarch64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-ios-aarch64.tar.gz) | 897.9 KiB | `native/linux/arm64` |
+| [fastfetch-ios-aarch64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-ios-aarch64.zip) | 921.6 KiB | `other` |
+| [fastfetch-linux-aarch64-polyfilled.deb](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-aarch64-polyfilled.deb) | 1.5 MiB | `native/linux/arm64` |
+| [fastfetch-linux-aarch64-polyfilled.rpm](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-aarch64-polyfilled.rpm) | 1.5 MiB | `native/linux/arm64` |
+| [fastfetch-linux-aarch64-polyfilled.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-aarch64-polyfilled.tar.gz) | 1.5 MiB | `native/linux/arm64` |
+| [fastfetch-linux-aarch64-polyfilled.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-aarch64-polyfilled.zip) | 1.5 MiB | `native/linux/arm64` |
+| [fastfetch-linux-aarch64.deb](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-aarch64.deb) | 1.5 MiB | `native/linux/arm64` |
+| [fastfetch-linux-aarch64.rpm](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-aarch64.rpm) | 1.5 MiB | `native/linux/arm64` |
+| [fastfetch-linux-aarch64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-aarch64.tar.gz) | 1.5 MiB | `native/linux/arm64` |
+| [fastfetch-linux-aarch64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-aarch64.zip) | 1.5 MiB | `native/linux/arm64` |
+| [fastfetch-linux-amd64-polyfilled.deb](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-amd64-polyfilled.deb) | 1.5 MiB | `native/linux/x64` |
+| [fastfetch-linux-amd64-polyfilled.rpm](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-amd64-polyfilled.rpm) | 1.5 MiB | `native/linux/x64` |
+| [fastfetch-linux-amd64-polyfilled.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-amd64-polyfilled.tar.gz) | 1.5 MiB | `native/linux/x64` |
+| [fastfetch-linux-amd64-polyfilled.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-amd64-polyfilled.zip) | 1.5 MiB | `native/linux/x64` |
+| [fastfetch-linux-amd64.deb](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-amd64.deb) | 1.5 MiB | `native/linux/x64` |
+| [fastfetch-linux-amd64.rpm](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-amd64.rpm) | 1.5 MiB | `native/linux/x64` |
+| [fastfetch-linux-amd64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-amd64.tar.gz) | 1.5 MiB | `native/linux/x64` |
+| [fastfetch-linux-amd64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-amd64.zip) | 1.5 MiB | `native/linux/x64` |
+| [fastfetch-linux-armv7l.deb](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-armv7l.deb) | 6.5 MiB | `native/linux/arm` |
+| [fastfetch-linux-armv7l.rpm](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-armv7l.rpm) | 1.1 MiB | `native/linux/arm` |
+| [fastfetch-linux-armv7l.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-armv7l.tar.gz) | 6.5 MiB | `native/linux/arm` |
+| [fastfetch-linux-armv7l.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-armv7l.zip) | 6.5 MiB | `native/linux/arm` |
+| [fastfetch-linux-i686.deb](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-i686.deb) | 1.6 MiB | `native/linux/x86` |
+| [fastfetch-linux-i686.rpm](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-i686.rpm) | 1.6 MiB | `native/linux/x86` |
+| [fastfetch-linux-i686.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-i686.tar.gz) | 1.6 MiB | `native/linux/x86` |
+| [fastfetch-linux-i686.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-i686.zip) | 1.6 MiB | `native/linux/x86` |
+| [fastfetch-linux-ppc64le.deb](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-ppc64le.deb) | 6.8 MiB | `other` |
+| [fastfetch-linux-ppc64le.rpm](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-ppc64le.rpm) | 1.3 MiB | `other` |
+| [fastfetch-linux-ppc64le.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-ppc64le.tar.gz) | 6.8 MiB | `native/unknown` |
+| [fastfetch-linux-ppc64le.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-ppc64le.zip) | 6.8 MiB | `other` |
+| [fastfetch-linux-riscv64.deb](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-riscv64.deb) | 6.2 MiB | `native/linux/riscv64` |
+| [fastfetch-linux-riscv64.rpm](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-riscv64.rpm) | 1.2 MiB | `native/linux/riscv64` |
+| [fastfetch-linux-riscv64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-riscv64.tar.gz) | 6.2 MiB | `native/linux/riscv64` |
+| [fastfetch-linux-riscv64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-riscv64.zip) | 6.3 MiB | `native/linux/riscv64` |
+| [fastfetch-linux-s390x.deb](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-s390x.deb) | 6.9 MiB | `other` |
+| [fastfetch-linux-s390x.rpm](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-s390x.rpm) | 1.3 MiB | `other` |
+| [fastfetch-linux-s390x.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-s390x.tar.gz) | 6.9 MiB | `native/unknown` |
+| [fastfetch-linux-s390x.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-s390x.zip) | 6.9 MiB | `other` |
+| [fastfetch-macos-universal.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-macos-universal.tar.gz) | 2.0 MiB | `native/darwin/x64` |
+| [fastfetch-macos-universal.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-macos-universal.zip) | 2.0 MiB | `native/darwin/x64` |
+| [fastfetch-musl-amd64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-musl-amd64.tar.gz) | 1.5 MiB | `native/linux/x64/musl` |
+| [fastfetch-musl-amd64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-musl-amd64.zip) | 1.6 MiB | `other` |
+| [fastfetch-netbsd-amd64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-netbsd-amd64.tar.gz) | 1.5 MiB | `native/linux/x64` |
+| [fastfetch-netbsd-amd64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-netbsd-amd64.zip) | 1.5 MiB | `other` |
+| [fastfetch-omnios-amd64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-omnios-amd64.tar.gz) | 1.7 MiB | `native/linux/x64` |
+| [fastfetch-omnios-amd64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-omnios-amd64.zip) | 1.7 MiB | `other` |
+| [fastfetch-openbsd-amd64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-openbsd-amd64.tar.gz) | 1.4 MiB | `native/linux/x64` |
+| [fastfetch-openbsd-amd64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-openbsd-amd64.zip) | 1.5 MiB | `other` |
+| [fastfetch-solaris-amd64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-solaris-amd64.tar.gz) | 1.5 MiB | `native/linux/x64` |
+| [fastfetch-solaris-amd64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-solaris-amd64.zip) | 1.6 MiB | `other` |
+| [fastfetch-tvos-aarch64.tar.gz](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-tvos-aarch64.tar.gz) | 837.2 KiB | `native/linux/arm64` |
+| [fastfetch-tvos-aarch64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-tvos-aarch64.zip) | 859.6 KiB | `other` |
+| [fastfetch-windows-aarch64.7z](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-windows-aarch64.7z) | 734.4 KiB | `native/win/arm64` |
+| [fastfetch-windows-aarch64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-windows-aarch64.zip) | 1.4 MiB | `native/win/arm64` |
+| [fastfetch-windows-amd64.7z](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-windows-amd64.7z) | 801.6 KiB | `native/win/x64` |
+| [fastfetch-windows-amd64.zip](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-windows-amd64.zip) | 1.5 MiB | `native/win/x64` |
+| [fastfetch_2.73.0_iphoneos-arm64.deb](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch_2.73.0_iphoneos-arm64.deb) | 551.4 KiB | `other` |
+| [SHA256SUMS.txt](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/SHA256SUMS.txt) | 6.4 KiB | `other` |
+| [SHA512SUMS.txt](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/SHA512SUMS.txt) | 10.6 KiB | `other` |
 
 ## 改进这些数据
 
@@ -133,4 +138,4 @@ fastfetch 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261218.yml` · 2026-12-18T06:08:13Z._
+_数据快照: `data/card/261219.yml` · 2026-12-19T05:42:57Z._
