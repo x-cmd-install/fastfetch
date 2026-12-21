@@ -14,11 +14,11 @@ x install fastfetch
 
 ## 代码洞察
 
-合计: **142,832** 行代码（覆盖前 5 种语言、共 **965** 个文件）。
+合计: **142,910** 行代码（覆盖前 5 种语言、共 **965** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| C | 100,765 | 7,804 | 14,969 | 566 |
+| C | 100,837 | 7,809 | 14,988 | 566 |
 | CHeader | 20,963 | 12,332 | 4,172 | 341 |
 | Json | 6,202 | 0 | 2 | 6 |
 | Bitbake | 5,929 | 1,166 | 26 | 26 |
@@ -37,22 +37,22 @@ x install fastfetch
 
 ## 流行度
 
-- **Star**: 25,684 · **Fork**: 989 · **开放 issue**: 1,458 · **贡献者**: 282
+- **Star**: 25,694 · **Fork**: 988 · **开放 issue**: 1,458 · **贡献者**: 284
 
 ## 累计统计
 
-- **发布数**: 191 · **已合并 PR**: 757 · **开放 PR**: 62 · **已关闭 issue**: 1377 · **开放 issue**: 81 · **提交数**: 8192
+- **发布数**: 191 · **已合并 PR**: 759 · **开放 PR**: 60 · **已关闭 issue**: 1378 · **开放 issue**: 80 · **提交数**: 8198
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 3 | 35 | 16 | 26 | 11 | 106 |
-| last60d | 2026-10-21 | 4 | 57 | 31 | 45 | 22 | 167 |
-| 90d | 2026-09-21 | 6 | 76 | 43 | 58 | 33 | 262 |
-| last180d | 2026-06-23 | 14 | 123 | 54 | 127 | 48 | 677 |
-| 360d | 2025-12-25 | 27 | 186 | 59 | 260 | 60 | 1487 |
-| last720d | 2024-12-30 | 62 | 310 | 61 | 606 | 77 | 2803 |
+| 30d | 2026-11-21 | 3 | 36 | 15 | 27 | 9 | 112 |
+| last60d | 2026-10-22 | 4 | 57 | 30 | 45 | 20 | 173 |
+| 90d | 2026-09-22 | 6 | 78 | 39 | 59 | 32 | 268 |
+| last180d | 2026-06-24 | 14 | 125 | 52 | 124 | 47 | 683 |
+| 360d | 2025-12-26 | 27 | 186 | 57 | 260 | 59 | 1493 |
+| last720d | 2024-12-31 | 62 | 312 | 59 | 606 | 76 | 2807 |
 
 ## Release 资产
 
@@ -129,24 +129,6 @@ x install fastfetch
 | [SHA256SUMS.txt](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/SHA256SUMS.txt) | 6.4 KiB | `other` |
 | [SHA512SUMS.txt](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/SHA512SUMS.txt) | 10.6 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/fastfetch) 上共有 **173** 个发行版报告此项目。**13** 个 ✅ 已是最新上游版本，**129** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.71.0` | ⚠️ outdated |
-| Debian 14 | `2.71.0` | ⚠️ outdated |
-| Debian 13 | `2.40.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.57.1` | ⚠️ outdated |
-| Arch | `2.73.1` | ✅ latest |
-| Homebrew | `2.73.1` | ✅ latest |
-| Fedora rawhide | `2.71.0` | ⚠️ outdated |
-| Nix unstable | `2.72.0` | ⚠️ outdated |
-| Void | `2.72.0` | ⚠️ outdated |
-| Alpine edge | `2.72.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.72.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 fastfetch 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `fastfetch` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -156,4 +138,4 @@ fastfetch 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T05:24:35Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T06:05:05Z._
