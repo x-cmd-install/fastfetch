@@ -14,11 +14,11 @@ x install fastfetch
 
 ## Code insight
 
-Total: **144,289** lines of code across **969** files in the top 5 languages.
+Total: **144,619** lines of code across **970** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 101,959 | 7,922 | 15,115 | 568 |
+| C | 102,215 | 7,946 | 15,120 | 569 |
 | CHeader | 21,086 | 12,372 | 4,200 | 343 |
 | Json | 6,236 | 0 | 2 | 6 |
 | Bitbake | 5,961 | 1,172 | 26 | 26 |
@@ -32,27 +32,27 @@ Total: **144,289** lines of code across **969** files in the top 5 languages.
 ## Release
 
 - **Latest**: `2.73.1` (2026-12-19)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-29
 - **Assets in release**: 70
 
 ## Popularity
 
-- **Stars**: 25,752 · **Forks**: 1,016 · **Open issues**: 1,472 · **Contributors**: 301
+- **Stars**: 25,762 · **Forks**: 1,019 · **Open issues**: 1,477 · **Contributors**: 304
 
 ## Totals (cumulative)
 
-- **Releases**: 191 · **Merged PRs**: 807 · **Open PRs**: 61 · **Closed issues**: 1391 · **Open issues**: 81 · **Commits**: 8295
+- **Releases**: 191 · **Merged PRs**: 811 · **Open PRs**: 64 · **Closed issues**: 1393 · **Open issues**: 84 · **Commits**: 8311
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 3 | 78 | 11 | 34 | 8 | 188 |
-| last60d | 2026-10-29 | 4 | 103 | 26 | 48 | 19 | 256 |
-| 90d | 2026-09-29 | 5 | 118 | 35 | 65 | 33 | 326 |
-| last180d | 2026-07-01 | 12 | 169 | 53 | 134 | 48 | 758 |
-| 360d | 2026-01-02 | 27 | 233 | 58 | 268 | 60 | 1557 |
-| last720d | 2025-01-07 | 62 | 354 | 60 | 612 | 77 | 2876 |
+| 30d | 2026-11-29 | 2 | 80 | 14 | 35 | 11 | 204 |
+| last60d | 2026-10-30 | 4 | 106 | 29 | 49 | 22 | 272 |
+| 90d | 2026-09-30 | 5 | 121 | 38 | 67 | 35 | 342 |
+| last180d | 2026-07-02 | 12 | 173 | 56 | 134 | 50 | 774 |
+| 360d | 2026-01-03 | 27 | 237 | 61 | 269 | 63 | 1573 |
+| last720d | 2025-01-08 | 62 | 357 | 63 | 613 | 80 | 2888 |
 
 ## Release assets
 
@@ -129,6 +129,24 @@ Total: **144,289** lines of code across **969** files in the top 5 languages.
 | [SHA256SUMS.txt](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/SHA256SUMS.txt) | 6.4 KiB | `other` |
 | [SHA512SUMS.txt](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/SHA512SUMS.txt) | 10.6 KiB | `other` |
 
+## Distribution status
+
+Reported by **176** distros on [repology.org](https://repology.org/project/fastfetch). **42** are ✅ on the latest upstream release, **99** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.71.0` | ⚠️ outdated |
+| Debian 14 | `2.71.0` | ⚠️ outdated |
+| Debian 13 | `2.40.4` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.57.1` | ⚠️ outdated |
+| Arch | `2.73.1` | ✅ latest |
+| Homebrew | `2.73.1` | ✅ latest |
+| Fedora rawhide | `2.71.0` | ⚠️ outdated |
+| Nix unstable | `2.72.0` | ⚠️ outdated |
+| Void | `2.72.0` | ⚠️ outdated |
+| Alpine edge | `2.73.1` | ✅ latest |
+| openSUSE Tumbleweed | `2.73.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for fastfetch lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `fastfetch` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -138,4 +156,4 @@ Install metadata for fastfetch lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:05:27Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:29:43Z._
