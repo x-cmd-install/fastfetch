@@ -14,15 +14,15 @@ x install fastfetch
 
 ## Code insight
 
-Total: **144,619** lines of code across **970** files in the top 5 languages.
+Total: **147,021** lines of code across **977** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 102,215 | 7,946 | 15,120 | 569 |
-| CHeader | 21,086 | 12,372 | 4,200 | 343 |
+| C | 104,152 | 8,006 | 15,369 | 577 |
+| CHeader | 21,102 | 12,375 | 4,202 | 342 |
 | Json | 6,236 | 0 | 2 | 6 |
 | Bitbake | 5,961 | 1,172 | 26 | 26 |
-| Cpp | 2,798 | 206 | 551 | 26 |
+| Cpp | 2,868 | 206 | 558 | 26 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **144,619** lines of code across **970** files in the top 5 languages.
 ## Release
 
 - **Latest**: `2.73.1` (2026-12-19)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 - **Assets in release**: 70
 
 ## Popularity
 
-- **Stars**: 25,762 · **Forks**: 1,019 · **Open issues**: 1,477 · **Contributors**: 304
+- **Stars**: 25,772 · **Forks**: 1,025 · **Open issues**: 1,479 · **Contributors**: 307
 
 ## Totals (cumulative)
 
-- **Releases**: 191 · **Merged PRs**: 811 · **Open PRs**: 64 · **Closed issues**: 1393 · **Open issues**: 84 · **Commits**: 8311
+- **Releases**: 191 · **Merged PRs**: 815 · **Open PRs**: 64 · **Closed issues**: 1396 · **Open issues**: 83 · **Commits**: 8329
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 80 | 14 | 35 | 11 | 204 |
-| last60d | 2026-10-30 | 4 | 106 | 29 | 49 | 22 | 272 |
-| 90d | 2026-09-30 | 5 | 121 | 38 | 67 | 35 | 342 |
-| last180d | 2026-07-02 | 12 | 173 | 56 | 134 | 50 | 774 |
-| 360d | 2026-01-03 | 27 | 237 | 61 | 269 | 63 | 1573 |
-| last720d | 2025-01-08 | 62 | 357 | 63 | 613 | 80 | 2888 |
+| 30d | 2026-11-30 | 2 | 82 | 15 | 36 | 10 | 222 |
+| last60d | 2026-10-31 | 4 | 107 | 30 | 51 | 21 | 290 |
+| 90d | 2026-10-01 | 5 | 125 | 39 | 70 | 34 | 360 |
+| last180d | 2026-07-03 | 12 | 177 | 57 | 137 | 49 | 792 |
+| 360d | 2026-01-04 | 27 | 241 | 62 | 272 | 62 | 1591 |
+| last720d | 2025-01-09 | 62 | 361 | 63 | 614 | 79 | 2893 |
 
 ## Release assets
 
@@ -129,24 +129,6 @@ Total: **144,619** lines of code across **970** files in the top 5 languages.
 | [SHA256SUMS.txt](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/SHA256SUMS.txt) | 6.4 KiB | `other` |
 | [SHA512SUMS.txt](https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/SHA512SUMS.txt) | 10.6 KiB | `other` |
 
-## Distribution status
-
-Reported by **176** distros on [repology.org](https://repology.org/project/fastfetch). **42** are ✅ on the latest upstream release, **99** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.71.0` | ⚠️ outdated |
-| Debian 14 | `2.71.0` | ⚠️ outdated |
-| Debian 13 | `2.40.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.57.1` | ⚠️ outdated |
-| Arch | `2.73.1` | ✅ latest |
-| Homebrew | `2.73.1` | ✅ latest |
-| Fedora rawhide | `2.71.0` | ⚠️ outdated |
-| Nix unstable | `2.72.0` | ⚠️ outdated |
-| Void | `2.72.0` | ⚠️ outdated |
-| Alpine edge | `2.73.1` | ✅ latest |
-| openSUSE Tumbleweed | `2.73.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for fastfetch lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `fastfetch` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -156,4 +138,4 @@ Install metadata for fastfetch lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:29:43Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:56:37Z._
