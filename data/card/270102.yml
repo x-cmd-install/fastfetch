@@ -1,0 +1,195 @@
+about:
+  description: "A maintained, feature-rich and performance oriented, neofetch like system information tool."
+  license: MIT
+  homepage: 
+  head: ac11a4a
+  archived: false
+  latestVersion: "2.74.0"
+  latestRelease: "2.74.0"
+  latestPrerelease: "2.68.0"
+  collectedAt: 2027-01-02T06:52:25Z
+timeline:
+  created: 2021-02-18
+  lastCommit: 2027-01-01
+  lastVersion: 2026-12-31
+  lastRelease: 2026-12-31
+  lastPrerelease: 2026-09-01
+popularity:
+  star: 25798
+  watcher: 59
+  fork: 1037
+  release: 192
+  contributor: 312
+  pullRequest: 1135
+  issue: 1484
+language:
+  C: 5187634
+  C++: 337032
+  Objective-C: 138937
+  CMake: 134504
+  Shell: 13631
+  Python: 13304
+totalBytes: 5825042
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 3
+    mergedPR: 87
+    openPR: 20
+    closedIssue: 37
+    openIssue: 12
+    commit: 242
+  last60d:
+    since: 2026-11-03
+    release: 5
+    mergedPR: 113
+    openPR: 35
+    closedIssue: 53
+    openIssue: 22
+    commit: 310
+  last90d:
+    since: 2026-10-04
+    release: 6
+    mergedPR: 129
+    openPR: 44
+    closedIssue: 72
+    openIssue: 36
+    commit: 380
+  last180d:
+    since: 2026-07-06
+    release: 13
+    mergedPR: 185
+    openPR: 62
+    closedIssue: 136
+    openIssue: 51
+    commit: 812
+  last360d:
+    since: 2026-01-07
+    release: 28
+    mergedPR: 249
+    openPR: 68
+    closedIssue: 275
+    openIssue: 64
+    commit: 1611
+  last720d:
+    since: 2025-01-12
+    release: 62
+    mergedPR: 368
+    openPR: 69
+    closedIssue: 609
+    openIssue: 81
+    commit: 2905
+total:
+  release: 192
+  mergedPR: 823
+  openPR: 70
+  closedIssue: 1399
+  openIssue: 85
+  commit: 8350
+---
+path: /home/runner/.x-repo/github.com/fastfetch-cli/fastfetch
+collectedAt: 2027-01-02T06:52:39Z
+loc:
+  C:
+    code: 105550
+    comments: 8079
+    blanks: 15606
+    files: 600
+  CHeader:
+    code: 21108
+    comments: 12377
+    blanks: 4214
+    files: 344
+  Json:
+    code: 6236
+    comments: 0
+    blanks: 2
+    files: 6
+  Bitbake:
+    code: 5961
+    comments: 1172
+    blanks: 26
+    files: 26
+  Cpp:
+    code: 2868
+    comments: 206
+    blanks: 558
+    files: 26
+  CMake:
+    code: 2819
+    comments: 200
+    blanks: 175
+    files: 1
+  ObjectiveC:
+    code: 2433
+    comments: 394
+    blanks: 377
+    files: 26
+  Python:
+    code: 317
+    comments: 56
+    blanks: 98
+    files: 3
+  Pan:
+    code: 301
+    comments: 0
+    blanks: 300
+    files: 1
+  CppHeader:
+    code: 271
+    comments: 20
+    blanks: 53
+    files: 4
+  Autoconf:
+    code: 183
+    comments: 21
+    blanks: 59
+    files: 4
+  Fish:
+    code: 135
+    comments: 0
+    blanks: 10
+    files: 1
+  Zsh:
+    code: 105
+    comments: 1
+    blanks: 7
+    files: 1
+  Bash:
+    code: 99
+    comments: 13
+    blanks: 11
+    files: 1
+  Sh:
+    code: 96
+    comments: 10
+    blanks: 30
+    files: 3
+  Svg:
+    code: 28
+    comments: 10
+    blanks: 1
+    files: 1
+  Xml:
+    code: 18
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 4303
+    blanks: 1119
+    files: 8
+  Text:
+    code: 0
+    comments: 8687
+    blanks: 25
+    files: 537
+total:
+  code: 148651
+  comments: 35568
+  blanks: 22684
+  files: 1594
+---
+
+---
